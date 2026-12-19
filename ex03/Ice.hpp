@@ -28,7 +28,7 @@ public:
 	Ice( void );
 	Ice( Ice const & src );
 	virtual ~Ice( void );
-	virtual Ice & operator = ( Ice const & rhs );
+	Ice & operator = ( Ice const & rhs );
 
 	virtual AMateria* clone( void ) const;
 	virtual void use( ICharacter & target );

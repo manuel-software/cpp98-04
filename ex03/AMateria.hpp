@@ -32,7 +32,7 @@ public:
 	AMateria( std::string const & type );
 	AMateria( AMateria const & src );
 	virtual ~AMateria( void );
-	virtual AMateria & operator = ( AMateria const & rhs );
+	AMateria & operator = ( AMateria const & rhs );
 
 	std::string const & getType( void ) const;
 
