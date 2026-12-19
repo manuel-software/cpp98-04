@@ -28,7 +28,7 @@ public:
 	WrongAnimal( void );
 	WrongAnimal( WrongAnimal const & src );
 	virtual ~WrongAnimal( void );
-	virtual WrongAnimal &	operator = ( WrongAnimal const & rhs );
+	WrongAnimal &	operator = ( WrongAnimal const & rhs );
 
 	std::string		getType( void ) const;
 

@@ -15,7 +15,7 @@
 /* Constructors */
 Dog::Dog( void ) : Animal("Dog") { LOG("Dog Default constructor called"); }
 
-Dog::Dog( Dog const & src )
+Dog::Dog( Dog const & src ) : Animal(src)
 {
 	LOG("Dog Copy constructor called");
 	*this = src;

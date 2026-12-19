@@ -28,7 +28,7 @@ public:
 	Animal( void );
 	Animal( Animal const & src );
 	virtual ~Animal( void );
-	virtual Animal &	operator = ( Animal const & rhs );
+	Animal &	operator = ( Animal const & rhs );
 
 	std::string		getType( void ) const;
 
