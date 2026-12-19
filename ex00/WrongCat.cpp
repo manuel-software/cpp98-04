@@ -18,7 +18,7 @@ WrongCat::WrongCat( void ) : WrongAnimal("Cat")
 	LOG("WrongCat Default constructor called");
 }
 
-WrongCat::WrongCat( WrongCat const & src )
+WrongCat::WrongCat( WrongCat const & src ) : WrongAnimal(src)
 {
 	LOG("WrongCat Copy constructor called");
 	*this = src;

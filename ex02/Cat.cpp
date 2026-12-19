@@ -18,7 +18,7 @@ Cat::Cat( void ) : AAnimal("Cat"), brain(new Brain())
 	LOG("Cat Default constructor called");
 }
 
-Cat::Cat( Cat const & src )
+Cat::Cat( Cat const & src ) : AAnimal(src)
 {
 	LOG("Cat Copy constructor called");
 	*this = src;

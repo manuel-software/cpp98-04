@@ -28,7 +28,7 @@ public:
 	Cure( void );
 	Cure( Cure const & src );
 	virtual ~Cure( void );
-	virtual Cure & operator = ( Cure const & rhs );
+	Cure & operator = ( Cure const & rhs );
 
 	virtual AMateria* clone( void ) const;
 	virtual void use( ICharacter & target );

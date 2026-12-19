@@ -18,7 +18,7 @@ Dog::Dog( void ) : AAnimal("Dog"), brain(new Brain())
 	LOG("Dog Default constructor called");
 }
 
-Dog::Dog( Dog const & src )
+Dog::Dog( Dog const & src ) : AAnimal(src)
 {
 	LOG("Dog Copy constructor called");
 	*this = src;
