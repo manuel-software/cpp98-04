@@ -1,0 +1,39 @@
+AAnimal String constructor called
+Brain Default constructor called
+Cat Default constructor called
+AAnimal String constructor called
+Brain Default constructor called
+Dog Default constructor called
+AAnimal String constructor called
+Brain Default constructor called
+Cat Default constructor called
+Cat destructor called
+Brain destructor called
+AAnimal destructor called
+Dog destructor called
+Brain destructor called
+AAnimal destructor called
+Cat destructor called
+Brain destructor called
+AAnimal destructor called
+=========================================
+AAnimal String constructor called
+Brain Default constructor called
+Cat Default constructor called
+AAnimal Copy constructor called
+AAnimal Assignment operator called
+Cat Copy constructor called
+Cat Assignment operator called
+Brain Copy constructor called
+Brain Assignment operator called
+Hello World!
+Foood!
+Hello World!
+=========================================
+=========================================
+Cat destructor called
+Brain destructor called
+AAnimal destructor called
+Cat destructor called
+Brain destructor called
+AAnimal destructor called

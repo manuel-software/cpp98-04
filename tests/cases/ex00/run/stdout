@@ -1,0 +1,21 @@
+Animal Default constructor called
+Animal String constructor called
+Dog Default constructor called
+Animal String constructor called
+Cat Default constructor called
+Dog 
+Cat 
+Meow
+Woof
+meta
+WrongAnimal String constructor called
+WrongCat Default constructor called
+Cat 
+wrong sound
+Animal destructor called
+Cat destructor called
+Animal destructor called
+Dog destructor called
+Animal destructor called
+WrongCat destructor called
+WrongAnimal destructor called
